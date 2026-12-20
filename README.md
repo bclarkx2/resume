@@ -1,6 +1,6 @@
 # resume
 
-Software Engineering resume for Brian Clark.
+Software Engineering resume for Brian Clarkson.
 
 View PDF here: https://bclarkx2.github.io/resume/resume.pdf
 
